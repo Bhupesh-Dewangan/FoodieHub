@@ -4,7 +4,7 @@ import "./index.css";
 import App from "./App.jsx";
 import { FilterContext } from "./Context/FilterContext.jsx";
 import { Provider } from "react-redux";
-import store from "./Redux/store.js";
+import store from "./redux/store.js";
 
 createRoot(document.getElementById("root")).render(
   <Provider store={store}>
